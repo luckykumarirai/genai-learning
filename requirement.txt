@@ -1,0 +1,8 @@
+langchain 
+lanchain-core
+langchain-community
+langchain-openai
+openai
+pypdf
+pymupdf
+tiktoekn
