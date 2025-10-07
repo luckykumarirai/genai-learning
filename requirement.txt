@@ -1,8 +1,9 @@
 langchain 
-lanchain-core
+langchain-core
 langchain-community
 langchain-openai
 openai
 pypdf
 pymupdf
-tiktoekn
+sentence-transformers
+chromadb

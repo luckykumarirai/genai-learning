@@ -1,0 +1,16 @@
+ 
+Artificial Intelligence (AI) is a branch of computer science that focuses on 
+creating machines capable of performing tasks that typically require human intelligence. 
+These tasks include learning, reasoning, problem-solving, perception, and language understanding.
+
+Machine Learning (ML) is a subset of AI that enables systems to learn from data 
+and improve performance over time without being explicitly programmed.
+
+Natural Language Processing (NLP) allows computers to understand, interpret, 
+and generate human language. It powers applications like chatbots, 
+language translation, and voice assistants such as Alexa and Siri.
+
+Generative AI, such as ChatGPT, uses large language models to produce human-like 
+text, summarize documents, and answer questions.
+
+This document is a sample text file created for testing a Retrieval-Augmented Generation (RAG) pipeline.
